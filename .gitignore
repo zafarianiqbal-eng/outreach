@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+data/outreach.db
+credentials.json
+token.json
+*.spec
+build/
+dist/
